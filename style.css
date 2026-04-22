@@ -1,0 +1,131 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #f8f9fa;
+  color: #222;
+  line-height: 1.7;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+nav {
+  background: white;
+  padding: 16px 0;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+  position: sticky;
+  top: 0;
+}
+
+.nav-wrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 24px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: #165dff;
+}
+
+.hero {
+  padding: 80px 0;
+  text-align: center;
+}
+
+.avatar {
+  width: 120px;
+  height: 120px;
+  background: #165dff;
+  border-radius: 50%;
+  margin: 0 auto 20px;
+}
+
+.hero h1 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.job {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 12px;
+}
+
+.desc {
+  color: #555;
+}
+
+footer {
+  padding: 30px 0;
+  text-align: center;
+  color: #999;
+  font-size: 14px;
+}
+
+.section {
+  padding: 60px 0;
+}
+.title {
+  font-size: 28px;
+  margin-bottom: 30px;
+  text-align: center;
+}
+.project-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+}
+.project-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+}
+.card-cover {
+  width: 100%;
+  height: 180px;
+  background: #eef4ff;
+}
+.card-info {
+  padding: 20px;
+}
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+.tag {
+  padding: 8px 16px;
+  background: #eef4ff;
+  color: #165dff;
+  border-radius: 20px;
+}
+.contact {
+  text-align: center;
+}
+
